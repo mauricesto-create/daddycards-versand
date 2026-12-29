@@ -1,8 +1,8 @@
 {
-  "version": "1.0.3",
-  "url": "https://github.com/mauricesto-create/daddycards-versand/releases/download/ddv-v1.0.3/DaddysDealsVersandSetup-1.0.3.exe",
-  "sha256": "f7337b2a8bab7d82c489c354f3ce8ebf23296dbf9bbc8e93573e41101546016e",
-  "release_notes": "Neues Design in Dunkelblau, Kompaktbrief als eigener Knopf und die neuen Portopreise ab 1. Januar 2027.",
-  "released_at": "2026-12-29T06:19:50.170112+00:00",
-  "size_bytes": 57017200
+  "version": "1.0.4",
+  "url": "https://github.com/mauricesto-create/daddycards-versand/releases/download/ddv-v1.0.4/DaddysDealsVersandSetup-1.0.4.exe",
+  "sha256": "62a6cbabbb537e873de5e9ca091c3922512f62e8bb61a3e6c4e07122e09e7a88",
+  "release_notes": "Neu: Whatnot-Bestellungen holen und Labels drucken. TikTok Shop ist eingebaut und startet nach der Freigabe. eBay meldet jetzt bei mehreren St\u00fcck die richtige Anzahl.",
+  "released_at": "2026-12-29T06:37:49.919510+00:00",
+  "size_bytes": 57048096
 }
