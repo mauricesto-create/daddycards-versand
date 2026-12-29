@@ -1,8 +1,8 @@
 {
-  "version": "1.0.5",
-  "url": "https://github.com/mauricesto-create/daddycards-versand/releases/download/ddv-v1.0.5/DaddysDealsVersandSetup-1.0.5.exe",
-  "sha256": "9fed9267b9e3f1fdf0740029cbff190afa39417151ac6218702f4f849b2599fe",
-  "release_notes": "eBay l\u00e4uft jetzt komplett \u00fcber die neue eBay-Schnittstelle. Voll erstattete Bestellungen bekommen eine rote Warnung. Beim Importieren der Einstellungen bleiben deine Drucker erhalten.",
-  "released_at": "2026-12-29T06:54:24.770408+00:00",
-  "size_bytes": 57034937
+  "version": "1.0.6",
+  "url": "https://github.com/mauricesto-create/daddycards-versand/releases/download/ddv-v1.0.6/DaddysDealsVersandSetup-1.0.6.exe",
+  "sha256": "e4062b95a5927a5bf5bbcd76a4b2900a797d093e0584fde38eadc4866c2d5138",
+  "release_notes": "Live-Mode fragt jetzt alle 5 Sekunden nach neuen Bestellungen. Die Einstellungen sind neu aufgeteilt in Zug\u00e4nge, Versand und Drucker, App.",
+  "released_at": "2026-12-29T07:18:01.872840+00:00",
+  "size_bytes": 57032156
 }
