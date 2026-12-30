@@ -1,8 +1,8 @@
 {
-  "version": "1.0.7",
-  "url": "https://github.com/mauricesto-create/daddycards-versand/releases/download/ddv-v1.0.7/DaddysDealsVersandSetup-1.0.7.exe",
-  "sha256": "8c1336679a7f56a0e51839bbcf7719a1c64383675b4735dbc4dd08b8c3004910",
-  "release_notes": "TikTok: Der TikTok-Name steht jetzt auf dem Etikett, in der Historie und in der Auswertung. H\u00e4lt TikTok den Namen direkt nach dem Kauf noch zur\u00fcck, steht dort eine feste K\u00e4ufernummer statt eines Strichs. Lange Bestellnummern werden komplett gedruckt.",
-  "released_at": "2026-12-30T19:53:34.665400+00:00",
-  "size_bytes": 57041076
+  "version": "1.0.8",
+  "url": "https://github.com/mauricesto-create/daddycards-versand/releases/download/ddv-v1.0.8/DaddysDealsVersandSetup-1.0.8.exe",
+  "sha256": "ea12a2f3e237231474fcf81f3b0b39e899558fe3d272db5bc212024e18f38a2a",
+  "release_notes": "TikTok: Gro\u00dfbrief und Kompaktbrief verschwinden beim Anklicken einer Bestellung nicht mehr. Alle vier Versandarten stehen jetzt auch bei TikTok zur Auswahl.",
+  "released_at": "2026-12-30T21:29:55.061519+00:00",
+  "size_bytes": 57029822
 }
