@@ -1,8 +1,8 @@
 {
-  "version": "1.0.6",
-  "url": "https://github.com/mauricesto-create/daddycards-versand/releases/download/ddv-v1.0.6/DaddysDealsVersandSetup-1.0.6.exe",
-  "sha256": "e4062b95a5927a5bf5bbcd76a4b2900a797d093e0584fde38eadc4866c2d5138",
-  "release_notes": "Live-Mode fragt jetzt alle 5 Sekunden nach neuen Bestellungen. Die Einstellungen sind neu aufgeteilt in Zug\u00e4nge, Versand und Drucker, App.",
-  "released_at": "2026-12-29T07:18:01.872840+00:00",
-  "size_bytes": 57032156
+  "version": "1.0.7",
+  "url": "https://github.com/mauricesto-create/daddycards-versand/releases/download/ddv-v1.0.7/DaddysDealsVersandSetup-1.0.7.exe",
+  "sha256": "8c1336679a7f56a0e51839bbcf7719a1c64383675b4735dbc4dd08b8c3004910",
+  "release_notes": "TikTok: Der TikTok-Name steht jetzt auf dem Etikett, in der Historie und in der Auswertung. H\u00e4lt TikTok den Namen direkt nach dem Kauf noch zur\u00fcck, steht dort eine feste K\u00e4ufernummer statt eines Strichs. Lange Bestellnummern werden komplett gedruckt.",
+  "released_at": "2026-12-30T19:53:34.665400+00:00",
+  "size_bytes": 57041076
 }
